@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "205015486441",
+    "project_id": "desafio6-7866e",
+    "storage_bucket": "desafio6-7866e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:205015486441:android:061b3b85a3f983dce20578",
+        "android_client_info": {
+          "package_name": "br.unisanta.consultorio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCGsAzkV-on88sO9Jr3Kb4xlHx_TiIQNQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
